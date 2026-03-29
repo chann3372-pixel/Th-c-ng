@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyên về thú cưng</title>
+    <style>
+        body {
+            background-color: #fcc2e0;
+            font-family: "Courier New", Courier, monospace;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .info-box {
+            background-color: white;
+            border: 3px solid #ff69b4;
+            border-radius: 15px;         
+            padding: 25px;
+            margin: 20px auto;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            max-width: 700px;
+            text-align: left;
+        }
+
+        h2 {
+            color: #ff1493;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 5px 0;
+            font-weight: bold;
+        }
+
+        input[type="text"], select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ff69b4;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;               
+            gap: 8px;                         
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin: 0;
+            transform: scale(1.1);
+            accent-color: #ff1493;           
+        }
+
+        .checkbox-item label {
+            margin: 0;
+            font-weight: normal;
+            cursor: pointer;
+		}
+
+        a {
+            color: #ff1493;
+            font-size: 18px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+		
+		.submit-btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #ff1493;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #ff69b4;
+            transform: scale(1.03);
+        }
+
+        a:hover {
+            color: #ff69b4;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img style="height:450px; width:100%; max-width:1905px; border-radius: 10px;"
+             src="https://sagobitypetshop.vn/wp-content/uploads/2023/07/Sagobity-pet-shop.jpg" 
+             alt="Thú cưng">
+
+        <h1 style="font-size:65px; color:white; text-shadow: 3px 3px 6px rgba(0,0,0,0.6); margin: 20px 0;">
+            Chuyên về thú cưng
+        </h1>
+        <div class="info-box">
+            <h2>Thông tin liên hệ</h2>
+            
+            <form>
+                <label for="hoten">Họ và tên liên hệ:</label>
+                <input type="text" id="hoten" placeholder="Nhập họ và tên">
+
+                <label for="sdt">Số điện thoại:</label>
+                <input type="text" id="sdt" placeholder="Nhập số điện thoại">
+
+                <label>Mục đích sử dụng:</label>
+                
+                <div class="checkbox-grid">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mucdich1" name="mucdich" value="tim">
+                        <label for="mucdich1">Tìm thú cưng lạc</label>
+                    </div>
+					<br>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mucdich2" name="mucdich" value="nhan">
+                        <label for="mucdich2">Nhận nuôi thú cưng</label>
+                    </div>
+					<br>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mucdich3" name="mucdich" value="timchu">
+                        <label for="mucdich3">Tìm chủ cho thú hoang</label>
+                    </div>
+					<br>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mucdich4" name="mucdich" value="timhieu">
+                        <label for="mucdich4">Tìm hiểu cách nuôi thú cưng</label>
+                    </div>
+                </div>
+
+                <label for="khuvuc">Khu vực sinh sống:</label>
+                <select id="khuvuc" name="khuvuc">
+                    <option value="">-- Chọn phường --</option>
+                    <option value="andong">Phường An Đông</option>
+                    <option value="tanmy">Phường Tân Mỹ</option>
+                    <option value="tanhung">Phường Tân Hưng</option>
+                    <option value="chanhhung">Phường Chánh Hưng</option>
+					<option value="phudinh">Phường Phú Định</option>
+                    <option value="binhdong">Phường Bình Đông</option>
+                    <option value="dienhong">Phường Diên Hồng</option>
+                    <option value="vuonlai">Phường Vườn Lài</option>
+                    <option value="hoahung">Phường Hòa Hưng</option>
+                    <option value="phuthuan">Phường Phú Thuận</option>
+                    <option value="minhphung">Phường Minh Phụng</option>
+                    <option value="binhthoi">Phường Bình Thới</option>
+                    <option value="hoabinh">Phường Hòa Bình</option>
+                    <option value="phutho">Phường Phú Thọ</option>
+                    <option value="donghungthuan">Phường Đông Hưng Thuận</option>
+                    <option value="trungmytay">Phường Trung Mỹ Tây</option>
+                    <option value="tanthoihiep">Phường Tân Thới Hiệp</option>
+                    <option value="thoian">Phường Thới An</option>
+                    <option value="anphudong">Phường An Phú Đông</option>
+                </select>
+				<button type="submit" class="submit-btn">
+                    Gửi thông tin
+                </button>
+            </form>
+        </div>
+
+        <br>
+        <a href="Giới thiệu.html">→ Giới thiệu chung về dự án</a>
+		<br>
+		<a href="tìm thú cưng đi lạc.html">→ Tìm thú cưng đi lạc</a>
+        <br>
+		<a href="t.html">→ Tìm chủ nhận nuôi</a>
+		<br>
+		<a href="cách nuôi.html">→ Cách nuôi đúng điệu</a>
+    </div>
+
+</body>
+</html>
